@@ -1,3 +1,26 @@
+# Impeccable for SVG wireframes
+
+**Independent fork by [Abdallah Mosulhy](https://github.com/abdallah-mosulhy).** This README was modified to introduce an optional [SVG adapter](scripts/svg-wireframes/) for [Paul Bakaus's Impeccable](https://github.com/pbakaus/impeccable). The original project guide follows below.
+
+Find small labels, low contrast, misaligned rows and overflow in a standalone SVG. Get the original source lines, a local interactive report and explicit coverage gaps. The adapter runs two actual Impeccable rules on simplified text samples and adds four geometry checks.
+
+[Download the adapter](https://github.com/abdallah-mosulhy/impeccable-wireframes/releases/download/wireframes-v1.0.0/svg-wireframes.zip) · [See the limits and examples](scripts/svg-wireframes/README.md) · [Agent Skill](scripts/svg-wireframes/SKILL.md)
+
+[![The wireframe review links three findings to the same misaligned row](scripts/svg-wireframes/preview.png)](scripts/svg-wireframes/)
+
+From a checkout of **this fork**, with Node.js 20+ and npm, run
+
+```sh
+cd scripts/svg-wireframes
+npm ci --ignore-scripts
+node inspect.mjs example.svg
+node inspect.mjs example.svg --html > review.html
+```
+
+Open `review.html` and select a finding. For your own file use `node inspect.mjs design.svg --width 390 --json`. The original installation instructions below install upstream Impeccable. Use the adapter separately for SVG checks.
+
+---
+
 # Impeccable
 
 The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.
