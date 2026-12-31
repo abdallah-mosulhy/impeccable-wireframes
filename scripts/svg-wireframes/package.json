@@ -1,0 +1,19 @@
+{
+  "name": "impeccable-svg-wireframes",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Inspect standalone SVG wireframes with Impeccable's static detector.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test adapter.test.mjs",
+    "demo": "node inspect.mjs example.svg"
+  },
+  "dependencies": {
+    "impeccable": "4.13.22",
+    "saxes": "6.0.0"
+  }
+}

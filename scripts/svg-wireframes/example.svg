@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216">
+  <title>Deliveries</title>
+  <rect width="360" height="216" fill="#eef1f5"/>
+  <g transform="translate(16 12)" fill="#132f3e">
+    <text x="0" y="20" font-size="20" font-weight="700">Today’s deliveries</text>
+    <g fill="#ffffff">
+      <rect y="36" width="328" height="44"/>
+      <rect x="2" y="88" width="328" height="44"/>
+      <rect y="140" width="328" height="44"/>
+    </g>
+    <g font-size="15">
+      <text x="16" y="63">Coffee filters</text>
+      <text x="16" y="115" fill="#a8b4bf">Tea leaves</text>
+      <text x="16" y="167">Honey jars</text>
+    </g>
+    <g text-anchor="end" fill="#235a4d">
+      <text x="310" y="63">Delivered</text>
+      <text x="310" y="115" font-size="9">On hold</text>
+      <text x="310" y="167">On time</text>
+    </g>
+  </g>
+</svg>

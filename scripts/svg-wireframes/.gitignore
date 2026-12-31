@@ -1,0 +1,4 @@
+# This adapter has a separate npm dependency graph.
+!package-lock.json
+node_modules/
+review.html
