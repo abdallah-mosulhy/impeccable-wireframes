@@ -2,6 +2,10 @@
 
 **Independent fork by [Abdallah Mosulhy](https://github.com/abdallah-mosulhy).** This README was modified to introduce an optional [SVG adapter](scripts/svg-wireframes/) for [Paul Bakaus's Impeccable](https://github.com/pbakaus/impeccable). The original project guide follows below.
 
+[**Try the browser example ↗**](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#impeccable-wireframes) · [Downloads](https://github.com/abdallah-mosulhy/impeccable-wireframes/releases/latest) · No sign-in
+
+[![SVG wireframe → Select layout finding → Locate SVG node](walkthrough.gif)](https://abdallah-mosulhy.github.io/kitfold-html/examples.html#impeccable-wireframes)
+
 Find small labels, low contrast, misaligned rows and overflow in a standalone SVG. Get the original source lines, a local interactive report and explicit coverage gaps. The adapter runs two actual Impeccable rules on simplified text samples and adds four geometry checks.
 
 [Download the adapter](https://github.com/abdallah-mosulhy/impeccable-wireframes/releases/download/wireframes-v1.0.0/svg-wireframes.zip) · [See the limits and examples](scripts/svg-wireframes/README.md) · [Agent Skill](scripts/svg-wireframes/SKILL.md)
@@ -287,3 +291,8 @@ Apache 2.0. See [LICENSE](LICENSE). Impeccable started from Anthropic's [fronten
 ---
 
 Created by [Paul Bakaus](https://www.paulbakaus.com)
+
+## Related tools
+
+- [One Ink](https://github.com/abdallah-mosulhy/one-ink) — Find one text color that works on every background in a palette.
+- [SVG Paint Trace](https://github.com/abdallah-mosulhy/svg-paint-trace) — Trace a gradient to the exact inline SVG that defines it.
